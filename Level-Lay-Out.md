@@ -1,0 +1,1 @@
+This page will discuss everything to do with level Layout, what each area includes and the way that we hope players will traverse through the map
