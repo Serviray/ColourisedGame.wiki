@@ -1,0 +1,1 @@
+This page will include all organizational tools such as naming conventions and any other things to keep a track of.
