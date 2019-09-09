@@ -1,0 +1,1 @@
+This page will include all things game-play such as controls, enemies, health, level layout and NPC amongst other things.
