@@ -1,5 +1,8 @@
 This page will be a general guide to the aesthetics and inspiration of Colourised. It will state what games we are referencing from as well as the style that we want to keep to when creating levels and characters.
 
+## Inspiration
+A lot of inspiration taken for the game comes from a similiar styled one; Night in the Woods. We will be taken inspiration for not only the overall design with the almost flat style, but also the animation for their characters with their marionette style.
+
 ## Environment Design
 Foliage, platforms and everything else included within the level should all follow the same style so that everything is the same and can be as cohesive as possible. The overall scene is structured around two concepts; a forest setting and warm colours, leaning more towards the red side of the spectrum. Scroll below to access the colour scheme link or go to the design home page.
 
