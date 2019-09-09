@@ -1,0 +1,1 @@
+This page will include any game-stories, and both prologue and epilogue ideas
