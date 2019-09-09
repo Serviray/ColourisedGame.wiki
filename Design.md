@@ -3,3 +3,5 @@ This design tab will include the asethetics of the game ( including Inspiration 
 [Style Guide](https://github.com/Serviray/ColourisedGame/wiki/Style-Guide)
 
 [Colour Palette](https://github.com/Serviray/ColourisedGame/wiki/Colour-Palette)
+
+[Main Character Concept - Flit](https://github.com/Serviray/ColourisedGame/wiki/Main-Character-Concept---Flit)
