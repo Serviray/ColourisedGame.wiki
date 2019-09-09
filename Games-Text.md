@@ -1,0 +1,1 @@
+This will include any kind of lore games text, any box text and any kinds of marketing and promotional descriptions
