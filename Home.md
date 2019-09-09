@@ -5,7 +5,7 @@ Welcome to the ColourisedGame wiki!
 
 [Gameplay](https://github.com/Serviray/ColourisedGame/wiki/Gameplay)
 
-[Lore](https://github.com/Serviray/ColourisedGame/wiki/Lore)
+[Games Text](https://github.com/Serviray/ColourisedGame/wiki/Games-Text)
 
 [Marketing](https://github.com/Serviray/ColourisedGame/wiki/Marketing)
 
